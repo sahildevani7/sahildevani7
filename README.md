@@ -1,7 +1,9 @@
 # Hey! I'm Sahil 👋
 
-🎓 4th Year Computer Science Student @ Toronto Metropolitan University  
-🔍 Actively looking for New Grad 2025 SWE Roles  
+🤖 Building agentic RL environments and evals at AfterQuery Experts
+🧠 Previously trained and evaluated LLMs with RLHF at Outlier
+🎓 BSc Computer Science, Toronto Metropolitan University '25
+🚀 Open to software engineering and AI engineering roles
 🔗 Visit my website @ [sahildevani.com](https://sahildevani.com) 
 <br>
 
