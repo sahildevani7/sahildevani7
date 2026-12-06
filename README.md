@@ -1,9 +1,9 @@
 # Hey! I'm Sahil 👋
 
-🤖 Building agentic RL environments and evals at AfterQuery Experts
-🧠 Previously trained and evaluated LLMs with RLHF at Outlier
-🎓 BSc Computer Science, Toronto Metropolitan University '25
-🚀 Open to software engineering and AI engineering roles
+🤖 Building agentic RL environments and evals at AfterQuery Experts  
+🧠 Previously trained and evaluated LLMs with RLHF at Outlier  
+🎓 BSc Computer Science, Toronto Metropolitan University '25  
+🚀 Open to software engineering and AI engineering roles  
 🔗 Visit my website @ [sahildevani.com](https://sahildevani.com) 
 <br>
 
